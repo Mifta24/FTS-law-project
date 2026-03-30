@@ -1,0 +1,58 @@
+# WordPress.gitignore
+
+# Core WordPress files that should not be tracked
+# (uncomment if you want to track them)
+# wp-config.php
+
+# Uploaded media files
+wp-content/uploads/
+wp-content/gravity_forms/
+wp-content/backupbuddy/
+wp-content/ips_cache/
+wp-content/cache/
+wp-content/tmp/
+wp-content/wpmu-dev/
+wp-content/ai1wm-backups/
+wp-content/updraft/
+wp-content/db-backup/
+wp-content/mu-plugins/
+
+# Cache files
+wp-content/cache/
+wp-content/tmp/
+*.log
+
+# Node modules (if any)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer dependencies
+/vendor/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Server configuration
+.htaccess
+*.pem
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# WP CLI
+wp-cli.yml
+
+# Build files (if using build tools)
+dist/
+build/
+*.min.js
+*.min.css
