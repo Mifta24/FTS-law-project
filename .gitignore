@@ -1,10 +1,9 @@
 # WordPress.gitignore
 
-# Core WordPress files that should not be tracked
-# (uncomment if you want to track them)
-# wp-config.php
+# Sensitive/local config
+wp-config.php
 
-# Uploaded media files
+# Uploaded media and generated content
 wp-content/uploads/
 wp-content/gravity_forms/
 wp-content/backupbuddy/
@@ -15,11 +14,9 @@ wp-content/wpmu-dev/
 wp-content/ai1wm-backups/
 wp-content/updraft/
 wp-content/db-backup/
-wp-content/mu-plugins/
+wp-content/upgrade/
 
-# Cache files
-wp-content/cache/
-wp-content/tmp/
+# Logs
 *.log
 
 # Node modules (if any)
@@ -54,5 +51,3 @@ wp-cli.yml
 # Build files (if using build tools)
 dist/
 build/
-*.min.js
-*.min.css
